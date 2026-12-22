@@ -31,3 +31,8 @@ The project is written in Java and uses XML for the user interface.
 - Android 7.0 (API 24) or later
 
 No special permissions or internet connection are required during use. This authentication mechanism is intended for educational demonstration.
+
+
+## Demonstration video
+
+[Watch the ContextLock demonstration (MP4)](ContextLock.mp4)
