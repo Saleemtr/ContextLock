@@ -35,4 +35,14 @@ No special permissions or internet connection are required during use. This auth
 
 ## Demonstration video
 
-[Watch the ContextLock demonstration (MP4)](ContextLock.mp4)
+
+
+
+
+
+[Download original MP4 (full quality)](https://github.com/Saleemtr/ContextLock/raw/refs/heads/main/ContextLock.mp4)
+
+
+
+https://github.com/user-attachments/assets/38eb0806-a312-4bf5-92b2-b0afb0e4bb16
+
